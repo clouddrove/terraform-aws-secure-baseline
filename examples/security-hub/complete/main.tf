@@ -2,7 +2,7 @@
 ## Copyright @ CloudDrove. All Right Reserved.
 
 provider "aws" {
-  region = "ca-central-1
+  region = "ca-central-1"
 
 module "security-hub" {
   source = "../../../modules/security_hub"
