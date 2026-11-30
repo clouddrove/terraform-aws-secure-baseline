@@ -43,7 +43,7 @@ jobs:
       aws_region: 'ca-central-1'
     secrets:
       BUILD_ROLE: ${{ secrets.BUILD_ROLE }}  
-  tf-checks-scloudtrail-complete-example:
+  tf-checks-cloudtrail-complete-example:
     if: github.actor != 'dependabot[bot]'
     uses: clouddrove/github-shared-workflows/.github/workflows/tf-checks.yml@v2
     with:
