@@ -21,3 +21,4 @@ module "security-hub" {
     "product/aws/inspector"
   ]
 }
+}
