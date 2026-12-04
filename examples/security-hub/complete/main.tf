@@ -2,8 +2,7 @@
 ## Copyright @ CloudDrove. All Right Reserved.
 
 provider "aws" {
-  region = "us-east-1"
-}
+  region = "ca-central-1"
 
 module "security-hub" {
   source = "../../../modules/security_hub"
@@ -21,4 +20,5 @@ module "security-hub" {
     "product/aws/guardduty",
     "product/aws/inspector"
   ]
+}
 }

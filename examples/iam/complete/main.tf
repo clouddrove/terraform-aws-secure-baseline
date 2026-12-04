@@ -4,7 +4,7 @@
 data "aws_caller_identity" "current" {}
 
 provider "aws" {
-  region = "us-east-1"
+  region = "ca-central-1"
 }
 
 module "iam-baseline" {
