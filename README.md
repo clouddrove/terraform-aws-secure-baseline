@@ -104,13 +104,13 @@ At [CloudDrove][website], has extensive experience in designing, building & migr
 
 <p align="center">We are <b> The Cloud Experts!</b></p>
 <hr />
-<p align="center">We ❤️  <a href="https://github.com/clouddrove">Open Source</a> and you can check out <a href="https://registry.terraform.io/namespaces/clouddrove">our other modules</a> to get help with your new Cloud ideas.</p>
+<p align="center">We ❤️  <a href="https://clouddrove.com/open-source">open source</a> and you can check out <a href="https://registry.terraform.io/namespaces/clouddrove">our other modules</a> to get help with your new Cloud ideas.</p>
 
   [website]: https://clouddrove.com
   [blog]: https://blog.clouddrove.com
   [slack]: https://www.launchpass.com/devops-talks
   [github]: https://github.com/clouddrove
-  [linkedin]: https://cpco.io/linkedin
+  [linkedin]: https://www.linkedin.com/company/clouddrove
   [twitter]: https://twitter.com/clouddrove/
-  [email]: https://clouddrove.com/contact-us.html
+  [email]: https://clouddrove.com/contact
   [terraform_modules]: https://github.com/clouddrove?utf8=%E2%9C%93&q=terraform-&type=&language=
